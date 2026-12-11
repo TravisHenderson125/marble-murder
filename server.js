@@ -28,6 +28,16 @@ const server = http.createServer((req, res) => {
     });
     return;
   }
+  const STATIC = { '/apple-touch-icon.png': 'image/png', '/icon-192.png': 'image/png', '/icon-512.png': 'image/png',
+    '/favicon.png': 'image/png', '/icon.svg': 'image/svg+xml', '/manifest.webmanifest': 'application/manifest+json' };
+  if (STATIC[url]) {
+    fs.readFile(path.join(__dirname, 'public', url.slice(1)), (err, buf) => {
+      if (err) { res.writeHead(404); return res.end('Not found'); }
+      res.writeHead(200, { 'Content-Type': STATIC[url], 'Cache-Control': 'public, max-age=86400' });
+      res.end(buf);
+    });
+    return;
+  }
   res.writeHead(404, { 'Content-Type': 'text/plain' }); res.end('Not found');
 });
 
