@@ -242,8 +242,7 @@ button.li[aria-pressed=true]{border-color:#1d1410;box-shadow:0 0 0 2px #1d1410;b
 <section id="setup">
   <header class="brand"><svg class="logo" viewBox="-12 -12 24 24" aria-hidden="true"><defs><radialGradient id="lg1" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#ffb3ba"/><stop offset=".45" stop-color="#ff2e3b"/><stop offset="1" stop-color="#5c0008"/></radialGradient></defs><circle r="11" fill="none" stroke="#ff2e3b" stroke-width="1.2" opacity=".6"/><circle r="7.5" fill="url(#lg1)"/><ellipse cx="-2.6" cy="-3.2" rx="2.6" ry="1.6" fill="#fff" opacity=".85"/><path d="M0 -12V-8.5M0 8.5V12M-12 0H-8.5M8.5 0H12" stroke="#ff2e3b" stroke-width="1.4" stroke-linecap="round"/></svg>
     <div><h1>Marble Murder</h1><p class="lead">Knock them off. Race them home.</p></div><button class="meb" id="meb" aria-label="Your account"></button></header>
-  <div class="toprow"><div class="modes" id="modes" role="tablist"><button data-mode="local" role="tab">Pass &amp; Play</button><button data-mode="online" role="tab">Online</button></div><button class="lockb" id="lockerb"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M7 3h10v2h3.5v2.5c0 3-2 5.2-4.8 5.6-.8 1.6-2.1 2.6-3.7 2.9V19h3.5v2.5h-9V19H10v-3c-1.6-.3-2.9-1.3-3.7-2.9C3.5 12.7 1.5 10.5 1.5 7.5V5H7zm0 4H3.7v.5c0 1.6 1 2.9 2.4 3.3A11 11 0 0 1 7 7zm10 0c0 1.4-.1 2.6-.4 3.8 1.4-.4 2.7-1.7 2.7-3.3V7z"/></svg><span class="lt">Locker</span></button><button class="lockb leadb" id="leadb" aria-label="Leaderboard"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M9 8h6v13H9zM2 13h6v8H2zm14 3h6v5h-6zM12 1.5l1.2 2.4 2.6.4-1.9 1.8.5 2.6L12 7.5l-2.4 1.2.5-2.6-1.9-1.8 2.6-.4z"/></svg><span class="lt">Leaders</span></button></div>
-  <button class="learn" id="tutb"><b class="bk"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="#7fb0ff" d="M4 4.5C4 3.7 4.7 3 5.5 3H11v16H5.5c-.8 0-1.5.6-1.5 1.4z"/><path fill="#4f86e8" d="M20 4.5c0-.8-.7-1.5-1.5-1.5H13v16h5.5c.8 0 1.5.6 1.5 1.4z"/><path d="M11 3h2v17h-2z" fill="#2a4f9c"/><path d="M6 7h3M6 10h3M15 7h3M15 10h3" stroke="#fff" stroke-opacity=".7" stroke-width="1.2" stroke-linecap="round"/></svg></b><span><strong>New here?</strong> Learn to play, one move at a time.</span><em>Tutorial →</em></button>
+  <div class="toprow"><div class="modes" id="modes" role="tablist"><button data-mode="local" role="tab">Pass &amp; Play</button><button data-mode="online" role="tab">Online</button></div><div class="tacts"><button class="lockb" id="lockerb"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M7 3h10v2h3.5v2.5c0 3-2 5.2-4.8 5.6-.8 1.6-2.1 2.6-3.7 2.9V19h3.5v2.5h-9V19H10v-3c-1.6-.3-2.9-1.3-3.7-2.9C3.5 12.7 1.5 10.5 1.5 7.5V5H7zm0 4H3.7v.5c0 1.6 1 2.9 2.4 3.3A11 11 0 0 1 7 7zm10 0c0 1.4-.1 2.6-.4 3.8 1.4-.4 2.7-1.7 2.7-3.3V7z"/></svg><span class="lt">Locker</span></button><button class="lockb leadb" id="leadb" aria-label="Leaderboard"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M9 8h6v13H9zM2 13h6v8H2zm14 3h6v5h-6zM12 1.5l1.2 2.4 2.6.4-1.9 1.8.5 2.6L12 7.5l-2.4 1.2.5-2.6-1.9-1.8 2.6-.4z"/></svg><span class="lt">Leaders</span></button><button class="lockb" id="tutb"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M3 5.2C3 4.5 3.6 4 4.3 4H10c.9 0 1.5.6 1.5 1.5V20c-.4-.6-1-1-1.8-1H4.3c-.7 0-1.3-.5-1.3-1.2zm18 0V17.8c0 .7-.6 1.2-1.3 1.2h-5.4c-.8 0-1.4.4-1.8 1V5.5c0-.9.6-1.5 1.5-1.5h5.7c.7 0 1.3.5 1.3 1.2z"/></svg><span class="lt">Tutorial</span></button></div></div>
   <div id="tiles" class="tiles hide">
     <button class="tile" data-step="host"><b class="ti">＋</b><span class="tt">Start game</span><span class="ts">Get a code to share</span></button>
     <button class="tile" data-step="join"><b class="ti">→</b><span class="tt">Join game</span><span class="ts">Enter a friend’s code</span></button>
@@ -511,7 +510,7 @@ body{background:radial-gradient(1200px 700px at 30% -10%,#23344a 0,#111a24 45%,#
 .li{background:rgba(255,255,255,.04);border:1px solid var(--line);color:var(--ink);border-radius:14px}
 button.li[aria-pressed=true]{border-color:#ffd23f;box-shadow:0 0 0 1px #ffd23f inset;background:#ffd23f14}
 .box{border-radius:20px}
-@media(max-width:520px){.orow:has(.seg){flex-wrap:wrap}.orow .seg{width:100%;grid-auto-columns:1fr}.lob .go{flex-direction:column}.lob .go .btn{width:100%}.prow{grid-template-columns:30px 44px minmax(0,1fr) auto;gap:8px}.prow .tm{display:none}.seg2 button{min-width:48px;padding:0 8px}.orow{padding:12px}.seg button{min-width:44px;padding:0 8px}.toprow .lockb .lt{display:none}}
+@media(max-width:520px){.orow:has(.seg){flex-wrap:wrap}.orow .seg{width:100%;grid-auto-columns:1fr}.lob .go{flex-direction:column}.lob .go .btn{width:100%}.prow{grid-template-columns:30px 44px minmax(0,1fr) auto;gap:8px}.prow .tm{display:none}.seg2 button{min-width:48px;padding:0 8px}.orow{padding:12px}.seg button{min-width:44px;padding:0 8px}}
 .medal{width:1.45em;height:1.45em;vertical-align:-.38em;flex:none;overflow:visible}
 .sym .medal{width:36px;height:36px}.pgrid .medal{width:44px;height:44px}.li .medal{width:46px;height:46px}
 #rev .ritem .medal{width:180px;height:180px}
@@ -576,6 +575,11 @@ button.li[aria-pressed=true]{border-color:#ffd23f;box-shadow:0 0 0 1px #ffd23f i
 .lbp{display:flex;flex-direction:column;align-items:flex-end}.lbp b{font-size:22px;color:#ffd23f;font-family:'Archivo Black',Archivo,system-ui,sans-serif;line-height:1}
 .linkb{background:none;border:0;color:#ffd23f;font-weight:700;text-decoration:underline;padding:0;font:inherit;cursor:pointer}
 .ptsg{color:#ffd23f}
+
+/* top row: modes + Locker / Leaders / Tutorial */
+.tacts{display:flex;gap:10px}
+.tacts .lockb{justify-content:center}
+@media(max-width:760px){.toprow{flex-direction:column;align-items:stretch}.tacts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.tacts .lockb{min-height:46px;padding:0 8px;font-size:14px;gap:6px}}
 </style>
 <script>
 // Standalone connector: gives the game the same "db" and "room" tools it uses inside Claude,
@@ -723,8 +727,8 @@ function applyMove(G,p,mv){
   for(const e of ev){const vn=G.players[e.v].name;txt+=e.yellow?`. ${vn} goes to their yellow spot`:`. ${vn} is sent back to start`}
   const homeNew=G.players.map((_,i)=>i).filter(i=>!homeBefore[i]&&allHome(G,i));
   finishTurn(G,p,txt,{card,mv,ev,p,homeNew})}
-function discardTurn(G,p,cid,txt){const P=G.players[p];P.stuck=(P.stuck||0)+1;const ci=P.hand.findIndex(c=>c.id===cid);const card=P.hand.splice(ci,1)[0];if(card.r==='TR')G.trumpGone=true;else G.discard.push(card);
-  finishTurn(G,p,txt||P.name+' had no move and discarded '+cardName(card),{card})}
+function discardTurn(G,p,cid,txt){const P=G.players[p];const chose=!txt&&onlyWild(G,p);P.stuck=(P.stuck||0)+1;const ci=P.hand.findIndex(c=>c.id===cid);const card=P.hand.splice(ci,1)[0];if(card.r==='TR')G.trumpGone=true;else G.discard.push(card);
+  finishTurn(G,p,txt||P.name+(chose?' chose not to play and discarded ':' had no move and discarded ')+cardName(card),{card})}
 // optional moves: a Joker, the Trump, or backing a marble out of the safe zone
 function optionalMove(G,m){return m.kind==='joker'||m.kind==='trump'||m.parts.some(p=>p.n<0&&G.marbles[p.mid].pos.t==='h')}
 function onlyWild(G,p){const mv=allMoves(G,p);return mv.length>0&&mv.every(m=>optionalMove(G,m))}
@@ -744,7 +748,19 @@ function finishTurn(G,p,txt,last,noDraw){
 function prog(G,m){const L=G.L;
   if(m.pos.t==='s')return 0;if(m.pos.t==='h')return L+25+m.pos.k*3;if(m.pos.t==='c')return 10+L*0.7;
   const rem=((m.o*SEG+YEL)-m.pos.i+L)%L;return 10+(L-rem)}
-function evalG(G,p){let s=0;const t=team(G,p);for(const m of G.marbles)s+=team(G,m.o)===t?prog(G,m):-0.9*prog(G,m);return s}
+// How valuable a marble is. Opponent marbles that just left start are cheap to knock off;
+// ones close to home are worth a lot more (value grows faster than distance).
+function mval(G,m,own){const L=G.L;if(m.pos.t==='s')return 0;if(m.pos.t==='h')return L+25+m.pos.k*3;
+  const d=m.pos.t==='c'?L*.7:L-(((m.o*SEG+YEL)-m.pos.i+L)%L);
+  return own?10+d:8+d*d/L*1.05}
+// Getting one player all the way home first is worth more than spreading progress around:
+// a finished player starts playing for teammates.
+const FIN=[0,6,18,38,68,124];
+function homeN(G,q){let h=0;for(const m of G.marbles)if(m.o===q&&m.pos.t==='h')h++;return h}
+function evalG(G,p){let s=0;const t=team(G,p);
+  for(const m of G.marbles)s+=team(G,m.o)===t?mval(G,m,true):-0.9*mval(G,m,false);
+  for(let q=0;q<G.n;q++)s+=(team(G,q)===t?1:-0.9)*FIN[homeN(G,q)];
+  return s}
 function danger(G,p){const L=G.L,t=team(G,p);let pen=0;
   const opp=G.marbles.filter(m=>team(G,m.o)!==t);
   for(const m of G.marbles){if(team(G,m.o)!==t||m.pos.t!=='k')continue;const i=m.pos.i;
@@ -761,10 +777,22 @@ function strat(G,G2,p,m,occ0){let s=0;const t=team(G,p);
     if(inS>0&&onT===0)s-=14;else if(inS>0&&onT===1)s-=3}
   // Joker trick: boost a teammate sitting on their own green so their next "get out" boosts you back
   if(m.kind==='joker'){const v=occ0.get(K(0,m.parts[0].to));
-    if(v&&v.o!==p&&team(G,v.o)===t&&m.parts[0].to.t==='k'&&m.parts[0].to.i===v.o*SEG+GREEN&&G.marbles.some(x=>x.o===v.o&&x.pos.t==='s'))s+=34}
+    if(v&&v.o!==p&&team(G,v.o)===t&&m.parts[0].to.t==='k'&&m.parts[0].to.i===v.o*SEG+GREEN&&G.marbles.some(x=>x.o===v.o&&x.pos.t==='s'))
+      s+=40+4*G.marbles.filter(x=>x.o===v.o&&x.pos.t==='s').length}
   for(const x of G2.marbles){if(team(G,x.o)!==t||x.pos.t!=='k')continue;
-    for(let q=0;q<G.n;q++)if(q!==x.o&&team(G,q)===t&&x.pos.i===q*SEG+GREEN&&G2.marbles.some(y=>y.o===q&&y.pos.t==='s'))s+=7}
+    // a marble parked on a teammate's green gets boosted to its own yellow when that teammate brings a marble out
+    for(let q=0;q<G.n;q++)if(q!==x.o&&team(G,q)===t&&x.pos.i===q*SEG+GREEN&&G2.marbles.some(y=>y.o===q&&y.pos.t==='s'))
+      s+=Math.max(6,.45*(10+G.L-mval(G2,x,true)))}
   return s}
+// The Trump is best saved until an opponent gets all 5 marbles home: knocking one of those out
+// forces them to bring it back before they can help their teammates again.
+function trumpCost(G,p,m){const v=G.marbles[m.parts[0].mid],q=v.o;
+  if(v.pos.t==='h'&&homeN(G,q)===NM)return 5;
+  const t=team(G,q),left=G.marbles.filter(x=>team(G,x.o)===t&&x.pos.t!=='h').length;
+  if(left<=2)return 30;           // their team is about to win: use it now
+  return 150}
+// Jokers are precious early (they get a marble out and can set up the boost trick); keep them unless the move is strong.
+function jokerCost(G,p){const out=G.marbles.filter(x=>team(G,x.o)===team(G,p)&&x.pos.t!=='s').length;return out<4?28:22}
 function botChoose(G,p,skill){skill=skill||G.cfg.skill||'normal';
   const mv=allMoves(G,p),hand=G.players[p].hand;
   if(!mv.length){if(canSwap(G,p))return{swap:true};const pick=hand.find(c=>!['JK','TR','A','J','Q','K'].includes(c.r))||hand[0];return{discard:pick.id}}
@@ -774,16 +802,20 @@ function botChoose(G,p,skill){skill=skill||G.cfg.skill||'normal';
   for(const m of mv){const G2=cloneG(G);const ev=[];
     for(const pt of m.parts){const x=G2.marbles[pt.mid];if(m.kind==='trump')x.pos={t:'s'};else place(G2,x,pt.to,ev)}
     const gain=evalG(G2,p)-base+strat(G,G2,p,m,occ0);
-    let s=gain-(m.kind==='joker'?20:0)-(m.kind==='trump'?45:0);
+    let s=gain-(m.kind==='joker'?jokerCost(G,p):0)-(m.kind==='trump'?trumpCost(G,p,m):0);
+    if(!hard)s-=.5*danger(G2,p);
     if(hard){s-=danger(G2,p);
       const c=hand.find(x=>x.id===m.card);
       if(starters&&m.kind!=='out'&&['A','J','Q','K'].includes(c.r)&&hand.filter(x=>['A','J','Q','K'].includes(x.r)).length<=1)s-=6;
-      for(const e of ev)if(e.start&&team(G,e.v)!==team(G,p))s+=4;
+
       s+=Math.random()*.5}
     else s+=Math.random()*(skill==='easy'?25:12);
     if(s>bs){bs=s;best=m;bgain=gain}}
   // Joker/Trump are optional: keep them for a better moment if this one is weak
-  if(best&&optionalMove(G,best)&&onlyWild(G,p)&&bgain<(best.kind==='trump'?45:22))return canSwap(G,p)?{swap:true}:{pass:true};
+  if(best&&optionalMove(G,best)&&onlyWild(G,p)&&bs<(best.kind==='trump'||best.kind==='joker'?4:-6)){if(canSwap(G,p))return{swap:true};
+    // throw away the least useful card, keeping the Joker/Trump (and starters) for later
+    const val=c=>c.r==='TR'?100:c.r==='JK'?90:['A','J','Q','K'].includes(c.r)?(G.marbles.some(m=>m.o===p&&m.pos.t==='s')?60:20):['7','9','8','4'].includes(c.r)?15:10;
+    const pick=hand.slice().sort((a,b)=>val(a)-val(b))[0];return{discard:pick.id}}
   return{move:best}}
 // ===== END ENGINE =====
 
@@ -1103,7 +1135,7 @@ async function hostAct(cid,a){if(!G||G.winner||a.v!==ON.v)return;const seat=ON.d
   const P=G.players[seat],cur=G.cur===seat&&!P.bot;let fn=null;
   if(a.op==='move'&&cur){const card=P.hand.find(c=>c.id===a.card);if(card){const want=JSON.stringify((a.parts||[]).map(p=>[p.mid,K(0,p.to||{})||'S',p.n??null]));
       const mv=movesFor(G,seat,card).find(m=>m.kind===a.kind&&JSON.stringify(m.parts.map(p=>[p.mid,K(0,p.to)||'S',p.n??null]))===want);if(mv)fn=()=>applyMove(G,seat,mv)}}
-  else if(a.op==='discard'&&cur&&!allMoves(G,seat).length&&P.hand.some(c=>c.id===a.card))fn=()=>discardTurn(G,seat,a.card);
+  else if(a.op==='discard'&&cur&&(!allMoves(G,seat).length||onlyWild(G,seat))&&P.hand.some(c=>c.id===a.card))fn=()=>discardTurn(G,seat,a.card);
   else if(a.op==='pass'&&cur&&onlyWild(G,seat))fn=()=>passTurn(G,seat);
   else if(a.op==='swap'&&cur&&canSwap(G,seat))fn=()=>swapHand(G,seat);
   else if(a.op==='timeout'&&cur)fn=()=>timeoutTurn(G,seat);
@@ -1156,7 +1188,7 @@ const LESSONS=[
  {t:'The Joker',x:'A <b>Joker</b> murders any marble on the track. One of your marbles jumps onto it, even straight from start!<br><br>Play the Joker on Blue.',s:[[5,30]],h:['JK'],g:g=>g.marbles[5].pos.t==='s'},
  {t:'Pro tip: the Joker boost',x:'One of the best plays in the game: Joker your teammate’s marble while it sits on <b>their green spot</b>.<br><br>They get boosted to their yellow, and your marble takes their green spot. So when they bring out their next marble, they land on you and boost you right back! Try it on Buddy.',s:[[10,43]],h:['JK'],g:g=>g.marbles[10].pos.i===38&&g.marbles.some(m=>m.o===0&&m.pos.t==='k'&&m.pos.i===43)},
  {t:'The Trump card',x:'There’s only <b>one</b> Trump card in the deck, and it’s gone once played. It sends any opponent marble back to start, even out of their safe zone! In a safe zone you can only hit the <b>last</b> marble to go in, the one nearest the entrance.<br><br>Play the Trump on Blue’s newest safe marble.',s:[[5,'h4'],[6,'h2']],h:['TR'],g:g=>g.marbles[6].pos.t==='s'},
- {t:'Must you play?',x:'You must play a card whenever you can, with a few exceptions: a <b>Joker</b>, the <b>Trump</b>, or an <b>8 or 9</b> that would back a marble out of your safe zone. If those are your only moves, you may tap <b>End turn</b>.<br><br>Stuck with no playable card for 5 turns in a row? You may turn in all 5 cards for new ones.'},
+ {t:'Must you play?',x:'You must play a card whenever you can, with a few exceptions: a <b>Joker</b>, the <b>Trump</b>, or an <b>8 or 9</b> that would back a marble out of your safe zone. If those are your only moves, you can play one, or tap <b>Discard a card</b> and throw away any card from your hand to end your turn (you draw a new one).<br><br>Stuck with no playable card for 5 turns in a row? You may turn in all 5 cards for new ones.'},
  {t:'Teamwork wins',x:'Once all 5 of your marbles are home, you keep playing: your cards now move your teammate’s marbles.<br><br>Splits help here too. Finish your last marble with part of a 7 or 9 and use the rest on your teammate. The first team with every marble home wins!'},
  {t:'You’re ready!',x:'That’s everything. Remember: exact landings murder, teammates get boosted, the center needs an exact count, and Jokers are better saved for the right moment.',end:1}];
 let TUT={i:0,done:false,msg:''};
@@ -1369,7 +1401,7 @@ function act(fn,isBot,intent){
   undoSnap=isBot?null:JSON.stringify(G);fn();resetUI();store.set('fm-game',G);render()}
 function pickCard(id){
   if(!myTurn())return;
-  if(ui.discard)return act(()=>discardTurn(G,G.cur,id),false,{op:'discard',card:id});
+  if(ui.discard||ui.dpick)return act(()=>discardTurn(G,G.cur,id),false,{op:'discard',card:id});
   ui.card=ui.card===id?null:id;ui.chosen=[];ui.sel=null;
   if(ui.card!=null){const st=state();if(st.selectable.length===1)ui.sel=st.selectable[0]}
   render()}
@@ -1571,7 +1603,8 @@ function renderPanel(st){
   else if(hidden)prompt='';
   else{const any=allMoves(G,G.cur).length>0;ui.discard=!any;ui.wild=onlyWild(G,G.cur);ui.swap=canSwap(G,G.cur);
     if(!any)prompt='<b>No legal moves.</b> Tap a card to throw it away and draw a new one.'+(ui.swap?' You’ve been stuck for 5 turns, so you can also turn in all 5 cards.':'');
-    else if(ui.wild&&ui.card==null)prompt='Your only moves are optional (a Joker, the Trump, or backing out of your safe zone). Play one, or tap <b>End turn</b>.'+(ui.swap?' Or turn in all 5 cards.':'');
+    else if(ui.wild&&ui.dpick)prompt='<b>Tap the card you want to throw away.</b> You’ll draw a new one and your turn ends.';
+    else if(ui.wild&&ui.card==null)prompt='Your only moves are optional (a Joker, the Trump, or backing out of your safe zone). Play one, or tap <b>Discard a card</b> to throw away any card and end your turn.'+(ui.swap?' Or turn in all 5 cards.':'');
     else if(ui.card==null)prompt=(mates?'All your marbles are home — you now play for your teammates. ':'')+(mode==='online'?'<b>Your turn!</b> ':'')+'Pick a card to play.';
     else if(!P.hand.some(x=>x.id===ui.card)){ui.card=null;ui.chosen=[];ui.sel=null;prompt='Pick a card to play.'}
     else{const c=P.hand.find(x=>x.id===ui.card);const h=HELP[c.r]||(c.r+': move one marble forward '+c.r+'.');
@@ -1585,8 +1618,8 @@ function renderPanel(st){
   else if(mode==='online'&&!mine)hand=ON.seat>=0?`<div class="hand">${ME.hand.map(c=>cardHTML(c,'',true)).join('')}</div>`:'';
   else if(bot)hand=`<div class="hand">${P.hand.map(()=>BACK).join('')}</div>`;
   else if(hidden)hand=`<button class="pass" id="reveal">Pass to ${esc(P.name)}<small>${esc(P.name)}, tap here to see your cards</small></button>`;
-  else hand=`<div class="hand" id="hand">${P.hand.map(c=>cardHTML(c,(ui.card===c.id?'sel ':'')+(ui.discard?'disc':movesFor(G,G.cur,c).length?'':'dim'))).join('')}</div>
-    <div class="acts">${ui.chosen.length&&st.complete?'<button class="btn" id="fin">Finish</button>':''}${ui.card!=null?'<button class="btn ghost" id="cancel">Cancel</button>':''}${ui.wild&&ui.card==null&&mode!=='tut'?'<button class="btn" id="endt">End turn</button>':''}${ui.swap&&ui.card==null&&mode!=='tut'?'<button class="btn ghost" id="swap">Turn in all 5 cards</button>':''}</div>`;
+  else hand=`<div class="hand" id="hand">${P.hand.map(c=>cardHTML(c,(ui.card===c.id?'sel ':'')+(ui.discard||ui.dpick?'disc':movesFor(G,G.cur,c).length?'':'dim'))).join('')}</div>
+    <div class="acts">${ui.chosen.length&&st.complete?'<button class="btn" id="fin">Finish</button>':''}${ui.card!=null||ui.dpick?'<button class="btn ghost" id="cancel">Cancel</button>':''}${ui.wild&&ui.card==null&&!ui.dpick&&mode!=='tut'?'<button class="btn" id="endt">Discard a card</button>':''}${ui.swap&&ui.card==null&&!ui.dpick&&mode!=='tut'?'<button class="btn ghost" id="swap">Turn in all 5 cards</button>':''}</div>`;
   const tm=timerOn()&&!hidden?`<div class="tbar" id="tbar"><i style="width:100%"></i></div>`:'';
   const last=G.last&&G.last.card;
   $('#panel').innerHTML=`<div class="box"><div class="turn"><i class="dot" style="background:${P.color}"></i><div style="flex:1"><b>${symOf(P)} ${esc(P.name)}${mode==='online'&&G.cur===ON.seat?' (you)':''}</b><span>${two?'Team '+'AB'[P.team]+' · ':''}Turn ${G.turn}${last?' · last card played: '+cardName(last):''}</span></div>${tm?'<span class="tsec" id="tsec"></span>':''}</div>
@@ -1601,7 +1634,7 @@ function renderPanel(st){
       <li>The red center is reached only by an exact count from a corner dot (green + 11). From the center, your next move goes out through any corner dot, forward only.</li>
       <li>7 splits between two marbles (both forward). 8 moves back 8. 9 moves 9 forward, or splits one forward, one back.</li>
       <li>Joker: put any of your marbles (even from start) on any marble on the track or center. Trump (one in the deck, gone once played): send any opponent marble back to start, even from the safe zone, but only the last marble to enter that safe zone.</li>
-      <li>You must play a card if you can. The exceptions: a Joker, the Trump, or an 8 or 9 that would back a marble out of your safe zone. If those are your only moves, you may End turn instead.</li>
+      <li>You must play a card if you can. The exceptions: a Joker, the Trump, or an 8 or 9 that would back a marble out of your safe zone. If those are your only moves, you may instead discard any card from your hand (and draw a new one) to end your turn.</li>
       <li>An 8, or the backward half of a 9, can move a marble backward out of your safe zone, back through your yellow spot.</li>
       <li>You can only murder or boost by landing exactly on a marble. You can pass other players' marbles, but never jump over your own.</li>
       <li>A boost knocks off whatever is on that yellow spot: an opponent goes back to start, and a teammate of another color gets boosted in turn, which can chain. If any boost in the chain would land on a marble of the same color, the move can’t be played.</li>
@@ -1615,9 +1648,9 @@ function renderPanel(st){
   const hd=$('#hand');if(hd)hd.onclick=e=>{const b=e.target.closest('[data-c]');if(b)pickCard(+b.dataset.c)};
   const a2=$('#again2');if(a2)a2.onclick=playAgain;const rv=$('#reveal');if(rv)rv.onclick=()=>{ui.revealed=true;render()};
   const fn=$('#fin');if(fn)fn.onclick=()=>commit(state().complete);
-  const et=$('#endt');if(et)et.onclick=()=>act(()=>passTurn(G,G.cur),false,{op:'pass'});
+  const et=$('#endt');if(et)et.onclick=()=>{ui.dpick=true;ui.card=null;ui.chosen=[];ui.sel=null;render()};
   const sw=$('#swap');if(sw)sw.onclick=()=>act(()=>swapHand(G,G.cur),false,{op:'swap'});
-  const cn=$('#cancel');if(cn)cn.onclick=()=>{ui.card=null;ui.chosen=[];ui.sel=null;render()};
+  const cn=$('#cancel');if(cn)cn.onclick=()=>{ui.card=null;ui.chosen=[];ui.sel=null;ui.dpick=false;render()};
 }
 function botTurn(){botT=null;if(!G||G.winner||!G.players[G.cur].bot)return;if(mode==='online'&&!actingHost())return;const p=G.cur;const c=botChoose(G,p);
   act(()=>{if(c.discard!==undefined)discardTurn(G,p,c.discard);else if(c.pass)passTurn(G,p);else if(c.swap)swapHand(G,p);else applyMove(G,p,c.move)},true)}
