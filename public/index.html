@@ -241,8 +241,8 @@ button.li[aria-pressed=true]{border-color:#1d1410;box-shadow:0 0 0 2px #1d1410;b
 <div id="intro" class="hide" role="dialog" aria-label="Marble Murder"></div>
 <section id="setup">
   <header class="brand"><svg class="logo" viewBox="-12 -12 24 24" aria-hidden="true"><defs><radialGradient id="lg1" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#ffb3ba"/><stop offset=".45" stop-color="#ff2e3b"/><stop offset="1" stop-color="#5c0008"/></radialGradient></defs><circle r="11" fill="none" stroke="#ff2e3b" stroke-width="1.2" opacity=".6"/><circle r="7.5" fill="url(#lg1)"/><ellipse cx="-2.6" cy="-3.2" rx="2.6" ry="1.6" fill="#fff" opacity=".85"/><path d="M0 -12V-8.5M0 8.5V12M-12 0H-8.5M8.5 0H12" stroke="#ff2e3b" stroke-width="1.4" stroke-linecap="round"/></svg>
-    <div><h1>Marble Murder</h1><p class="lead">Knock them off. Race them home.</p></div></header>
-  <div class="toprow"><div class="modes" id="modes" role="tablist"><button data-mode="local" role="tab">Pass &amp; Play</button><button data-mode="online" role="tab">Online</button></div><button class="lockb" id="lockerb"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M7 3h10v2h3.5v2.5c0 3-2 5.2-4.8 5.6-.8 1.6-2.1 2.6-3.7 2.9V19h3.5v2.5h-9V19H10v-3c-1.6-.3-2.9-1.3-3.7-2.9C3.5 12.7 1.5 10.5 1.5 7.5V5H7zm0 4H3.7v.5c0 1.6 1 2.9 2.4 3.3A11 11 0 0 1 7 7zm10 0c0 1.4-.1 2.6-.4 3.8 1.4-.4 2.7-1.7 2.7-3.3V7z"/></svg><span class="lt">Locker</span></button></div>
+    <div><h1>Marble Murder</h1><p class="lead">Knock them off. Race them home.</p></div><button class="meb" id="meb" aria-label="Your account"></button></header>
+  <div class="toprow"><div class="modes" id="modes" role="tablist"><button data-mode="local" role="tab">Pass &amp; Play</button><button data-mode="online" role="tab">Online</button></div><button class="lockb" id="lockerb"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M7 3h10v2h3.5v2.5c0 3-2 5.2-4.8 5.6-.8 1.6-2.1 2.6-3.7 2.9V19h3.5v2.5h-9V19H10v-3c-1.6-.3-2.9-1.3-3.7-2.9C3.5 12.7 1.5 10.5 1.5 7.5V5H7zm0 4H3.7v.5c0 1.6 1 2.9 2.4 3.3A11 11 0 0 1 7 7zm10 0c0 1.4-.1 2.6-.4 3.8 1.4-.4 2.7-1.7 2.7-3.3V7z"/></svg><span class="lt">Locker</span></button><button class="lockb leadb" id="leadb" aria-label="Leaderboard"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M9 8h6v13H9zM2 13h6v8H2zm14 3h6v5h-6zM12 1.5l1.2 2.4 2.6.4-1.9 1.8.5 2.6L12 7.5l-2.4 1.2.5-2.6-1.9-1.8 2.6-.4z"/></svg><span class="lt">Leaders</span></button></div>
   <button class="learn" id="tutb"><b class="bk"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="#7fb0ff" d="M4 4.5C4 3.7 4.7 3 5.5 3H11v16H5.5c-.8 0-1.5.6-1.5 1.4z"/><path fill="#4f86e8" d="M20 4.5c0-.8-.7-1.5-1.5-1.5H13v16h5.5c.8 0 1.5.6 1.5 1.4z"/><path d="M11 3h2v17h-2z" fill="#2a4f9c"/><path d="M6 7h3M6 10h3M15 7h3M15 10h3" stroke="#fff" stroke-opacity=".7" stroke-width="1.2" stroke-linecap="round"/></svg></b><span><strong>New here?</strong> Learn to play, one move at a time.</span><em>Tutorial →</em></button>
   <div id="tiles" class="tiles hide">
     <button class="tile" data-step="host"><b class="ti">＋</b><span class="tt">Start game</span><span class="ts">Get a code to share</span></button>
@@ -281,6 +281,21 @@ button.li[aria-pressed=true]{border-color:#1d1410;box-shadow:0 0 0 2px #1d1410;b
 
 <div id="pick" class="hide" role="dialog" aria-label="Pick a symbol"><div class="pk"><h2>Pick a symbol</h2><div class="pgrid"></div><button class="btn ghost" id="pkx">Close</button></div></div>
 <div id="rev" class="hide" role="dialog" aria-label="Unlocked reward"></div>
+<section id="login" class="hide"><div class="sheet lgn">
+  <svg class="lgcoin" viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="lgr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff1c1"/><stop offset=".35" stop-color="#e2b65a"/><stop offset=".7" stop-color="#9a6b1f"/><stop offset="1" stop-color="#5b3c0c"/></linearGradient><radialGradient id="lgen" cx=".5" cy=".3" r=".8"><stop offset="0" stop-color="#3b4d66"/><stop offset="1" stop-color="#0b111b"/></radialGradient><radialGradient id="lgm" cx=".36" cy=".3" r=".78"><stop offset="0" stop-color="#ffb3ba"/><stop offset=".4" stop-color="#ff2e3b"/><stop offset="1" stop-color="#3a0005"/></radialGradient></defs>
+    <circle cx="60" cy="60" r="56" fill="url(#lgr)"/><circle cx="60" cy="60" r="46" fill="url(#lgen)"/><circle cx="60" cy="60" r="38" fill="none" stroke="#cf9a36" stroke-opacity=".5"/>
+    <text x="60" y="66" text-anchor="middle" font-family="Archivo Black,Arial Black,system-ui,sans-serif" font-weight="900" font-size="30" fill="url(#lgr)">MM</text><circle cx="60" cy="84" r="6" fill="url(#lgm)"/></svg>
+  <h1 class="lgt">Marble Murder</h1>
+  <p class="lgs">Log in to save your wins, unlocks and leaderboard points.</p>
+  <label class="jl" for="lgname">Name</label><input type="text" id="lgname" maxlength="14" placeholder="Your name" autocomplete="username" autocapitalize="words">
+  <label class="jl" for="lgpin">4-digit PIN</label><input type="password" id="lgpin" maxlength="4" inputmode="numeric" pattern="[0-9]*" placeholder="••••" autocomplete="current-password">
+  <p class="msg" id="lgmsg" aria-live="polite"></p>
+  <button class="btn" id="lggo">Log in</button>
+  <p class="lgor"><span>or</span></p>
+  <button class="btn ghost" id="lgguest">Play as guest</button>
+  <p class="lgn2">New here? Type a name and pick any 4-digit PIN to create your player. Guests can play everything, but nothing is saved to an account or the leaderboard.</p>
+</div></section>
+<section id="leaders" class="hide"><div class="sheet" id="lb"></div></section>
 <section id="locker" class="hide"><div class="sheet" id="lk"></div></section>
 <section id="lobby" class="hide"><div class="sheet lob" id="lob"></div></section>
 
@@ -532,6 +547,35 @@ button.li[aria-pressed=true]{border-color:#ffd23f;box-shadow:0 0 0 1px #ffd23f i
 @keyframes hdrop{from{transform:translateY(-160px) scale(.6);opacity:0}to{transform:none;opacity:1}}
 @keyframes hring{from{transform:scale(.3);opacity:0}60%{opacity:1}to{transform:scale(1);opacity:.9}}
 @media(max-width:420px){.hm{left:calc(50% - 29px + (var(--i) - 2) * 48px)}}
+
+/* login + leaderboard */
+.brand .meb{margin-left:auto;align-self:flex-start;flex:none}.brand>div{min-width:0}
+.meb{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 12px 0 6px;border-radius:999px;border:1px solid #ffffff22;background:#ffffff0d;color:#e9eef5;font-weight:700;font-size:14px;max-width:150px;white-space:nowrap}
+.meb .mn{overflow:hidden;text-overflow:ellipsis}.meb.guest{padding:0 14px;color:#ffd23f;border-color:#ffd23f55}
+.meb svg{flex:none}
+
+
+#joinbox input.mine,.prow input.mine{background:#ffffff08!important;color:#ffd23f!important;font-weight:700;border-color:#ffd23f44!important}
+.lgn{max-width:420px;margin:6vh auto 0;text-align:center;display:flex;flex-direction:column}
+.lgn .jl{text-align:left}.lgn input{display:block;width:100%;box-sizing:border-box;background:var(--field);border:1px solid var(--line);color:var(--ink);border-radius:12px;font:600 18px Archivo,system-ui,sans-serif;padding:12px 14px;min-height:54px;margin-bottom:4px}
+.lgn input:focus{outline:none;border-color:#ffd23f99;box-shadow:0 0 0 4px #ffd23f22}#lgpin{letter-spacing:.5em;font-size:22px}
+.lgcoin{width:96px;height:96px;margin:0 auto 8px;filter:drop-shadow(0 8px 18px #0008)}
+.lgt{font-family:'Archivo Black',Archivo,system-ui,sans-serif;font-size:28px;margin:0 0 4px;letter-spacing:.02em}
+.lgs{color:var(--mut,#9aa7b8);margin:0 0 14px}
+.lgn .btn{width:100%;margin-top:6px}
+.lgor{display:flex;align-items:center;gap:10px;color:var(--mut,#9aa7b8);font-size:13px;margin:12px 0 6px}.lgor::before,.lgor::after{content:"";flex:1;height:1px;background:#ffffff1f}
+.lgn2{color:var(--mut,#9aa7b8);font-size:13px;line-height:1.45;margin:14px 0 0}
+.lbx{color:var(--mut,#9aa7b8);line-height:1.45}.lbx b{color:#e9eef5}
+.lbl{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.lbl li{display:flex;align-items:center;gap:12px;padding:10px 14px;border-radius:14px;background:#ffffff0a;border:1px solid #ffffff12}
+.lbl li.me{border-color:#ffd23f88;background:#ffd23f12}
+.lbl .rk{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:14px;background:#ffffff14;flex:none}
+.lbl .rk.r1{background:linear-gradient(#fff1c1,#cf9a36);color:#3a2604}.lbl .rk.r2{background:linear-gradient(#ffffff,#9aa5b1);color:#1d2530}.lbl .rk.r3{background:linear-gradient(#ffd0a8,#a8612b);color:#2b1404}
+.lbl svg{flex:none}
+.lbn{flex:1;min-width:0;display:flex;flex-direction:column}.lbn b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.lbn small,.lbp small{color:var(--mut,#9aa7b8);font-size:12px}
+.lbp{display:flex;flex-direction:column;align-items:flex-end}.lbp b{font-size:22px;color:#ffd23f;font-family:'Archivo Black',Archivo,system-ui,sans-serif;line-height:1}
+.linkb{background:none;border:0;color:#ffd23f;font-weight:700;text-decoration:underline;padding:0;font:inherit;cursor:pointer}
+.ptsg{color:#ffd23f}
 </style>
 <script>
 // Standalone connector: gives the game the same "db" and "room" tools it uses inside Claude,
@@ -571,6 +615,7 @@ button.li[aria-pressed=true]{border-color:#ffd23f;box-shadow:0 0 0 1px #ffd23f i
       peers(){return r.peers},on(){return()=>{}},emit:async()=>{},connected:()=>open,
       leave:async()=>{rooms.delete(name);raw({op:'leave',room:name})}}}};
   connect();
+  window.MM_API=true;
   window.claude={use:async n=>n==='db'?db:n==='room'?room:null};
 })();
 
@@ -846,20 +891,21 @@ function renderSetup(){
   $('#counts').innerHTML=[3,4,5,6,7,8].map(n=>`<button aria-pressed="${n===S.n}" data-n="${n}">${n}</button>`).join('');
   const two=!S.solo&&S.n%2===0;
   $('#shape').textContent=two?'2 teams · teammates sit across from each other':'Every player for themselves';
+  const mine=logged();if(mine){S.rows[0].name=ME.name;S.rows[0].bot=false;S.jname=ME.name}renderMe();
   $('#prows').innerHTML=S.rows.slice(0,S.n).map((r,i)=>{
-    const friend=on&&i>0&&!r.bot;
+    const friend=on&&i>0&&!r.bot,lockd=mine&&i===0;
     return`<div class="prow">
     <button class="sw" data-sw="${i}" style="background:${r.color}" aria-label="Change colour for seat ${i+1}"></button>
     ${friend?'<span class="sym empty">?</span>':`<button class="sym" data-sy="${i}" aria-label="Symbol: ${SYMS[r.sym][1]}" title="${SYMS[r.sym][1]}">${symBadge(r.sym,36)}</button>`}
-    <input type="text" data-nm="${i}" value="${friend?'':esc(r.name)}" maxlength="14" ${friend?'disabled placeholder="Friend joins with code"':'placeholder="Name"'} aria-label="Name for seat ${i+1}">
+    <input type="text" data-nm="${i}" value="${friend?'':esc(r.name)}" maxlength="14" ${friend?'disabled placeholder="Friend joins with code"':lockd?'readonly class="mine" title="You’re logged in"':'placeholder="Name"'} aria-label="Name for seat ${i+1}">
     ${two?`<span class="tm t${i%2}">${'AB'[i%2]}</span>`:''}
-    ${on&&i===0?'<span class="youb">You</span>':`<div class="seg2" role="group" aria-label="Seat ${i+1} player type"><button type="button" data-who="${i}" data-v="0" aria-pressed="${!r.bot}">${on?'Friend':'Human'}</button><button type="button" data-who="${i}" data-v="1" aria-pressed="${!!r.bot}">CPU</button></div>`}</div>`}).join('');
+    ${(on||lockd)&&i===0?'<span class="youb">You</span>':`<div class="seg2" role="group" aria-label="Seat ${i+1} player type"><button type="button" data-who="${i}" data-v="0" aria-pressed="${!r.bot}">${on?'Friend':'Human'}</button><button type="button" data-who="${i}" data-v="1" aria-pressed="${!!r.bot}">CPU</button></div>`}</div>`}).join('');
   $('#oSolo').checked=S.solo;$('#oHide').checked=S.hide;
   $('#oTimer').innerHTML=[[0,'Off'],[10,'10s'],[30,'30s'],[60,'60s']].map(([v,l])=>`<button type="button" data-tm="${v}" aria-pressed="${S.timer===v}">${l}</button>`).join('');
   $('#oSkill').innerHTML=[['easy','Easy'],['normal','Normal'],['hard','Hard']].map(([v,l])=>`<button type="button" data-sk="${v}" aria-pressed="${(S.skill||'normal')===v}">${l}</button>`).join('');
   $('#oSkillL').classList.toggle('dim',!S.rows.slice(0,S.n).some((r,i)=>r.bot&&!(on&&i===0)));
   $('#oHideL').classList.toggle('hide',on);
-  $('#jname').value=S.jname||'';
+  $('#jname').value=S.jname||'';$('#jname').readOnly=mine;$('#jname').classList.toggle('mine',mine);
   {const jw=prof(S.jname).wins;if(!symOk(S.jsym,jw))S.jsym=0;$('#jsyms').innerHTML=symGrid(S.jsym,jw,'data-js');
    $('#jprof').innerHTML=S.jname?`${marbleSVG(COLORS[1],prof(S.jname).skin,22,'jp')} ${esc(S.jname)}: <b>${jw}</b> win${jw===1?'':'s'}`:'';}
   $('#start').textContent=on?'Create game':'Deal the cards';
@@ -902,7 +948,7 @@ $('#rejoin').onclick=()=>{const og=store.get('mm-online');if(og)enterOnline(og.c
 $('#join').onclick=()=>joinOnline();
 // ---------- locker ----------
 let LK='';
-function openLocker(){LK=LK||S.jname||S.rows[0].name||'';show('locker');renderLocker()}
+function openLocker(){LK=LK||(logged()?ME.name:'')||S.jname||S.rows[0].name||'';show('locker');renderLocker()}
 function renderLocker(){
   const pr=prof(LK),w=pr.wins,nx=nextUnlock(w),all=Object.values(profs());
   const col=COLORS[1],sec=(t,h)=>`<h2 class="lh">${t}</h2><div class="lgrid">${h}</div>`;
@@ -916,7 +962,7 @@ function renderLocker(){
     ${sec('Colors',COLORS.map((c,i)=>[c,i]).filter(([c,i])=>CW[i]<=w).map(([c,i])=>`<div class="li"><i class="lc" style="background:${c}"></i><span>${CNAME[i]}</span></div>`).join('')+mystery(w,'li'))}`;
   $('#lkname').onchange=e=>{LK=e.target.value.trim();renderLocker()};
   $('#lkback').onclick=()=>{show('setup');renderSetup()};
-  $('#lk').querySelectorAll('[data-skin]').forEach(b=>b.onclick=()=>{if(!LK)return toast('Type a nickname first.');const p=prof(LK);p.skin=b.dataset.skin;saveProf(p);renderLocker()})}
+  $('#lk').querySelectorAll('[data-skin]').forEach(b=>b.onclick=()=>{if(!LK)return toast('Type a nickname first.');setSkin(LK,b.dataset.skin);renderLocker()})}
 $('#lockerb').onclick=openLocker;
 $('#tutb').onclick=()=>{mode='tut';G=null;loadLesson(0)};
 $('#jcode').addEventListener('keydown',e=>{if(e.key==='Enter')joinOnline()});
@@ -1137,7 +1183,7 @@ function tutCheck(){const L=LESSONS[TUT.i];if(!L.g)return;const ok=!!L.g(G);TUT.
 let mode='local',G=null,GM=null,ui=null,undoSnap=null,botT=null,newArm=false,lastView=0;
 const resetUI=()=>{ui={card:null,chosen:[],sel:null,revealed:false,discard:false,started:0,timedOut:false}};
 function humans(){return G.players.filter(p=>!p.bot).length}
-function show(id){for(const x of['setup','lobby','game','locker'])$('#'+x).classList.toggle('hide',x!==id);window.scrollTo(0,0)}
+function show(id){for(const x of['setup','lobby','game','locker','login','leaders'])$('#'+x).classList.toggle('hide',x!==id);window.scrollTo(0,0)}
 function backToSetup(){if(mode==='tut')mode='local';$('#tut').classList.add('hide');ostep='';$('#dc').classList.add('hide');clearTimeout(botT);G=null;GM=null;fireworks(false);$('#win').classList.add('hide');$('#wbg').classList.add('hide');winShown=false;show('setup');renderSetup()}
 let introNext=false,introUntil=0;
 function startGame(g){introNext=!!(g&&g.turn===1&&!(g.log&&g.log.length)&&mode!=='tut'&&!matchMedia('(prefers-reduced-motion: reduce)').matches);$('#tut').classList.toggle('hide',mode!=='tut');Z.s=1;setTimeout(applyZ,0);G=fixNames(g);animKey=G&&G.last&&G.last.k;GM=null;resetUI();undoSnap=null;winShown=false;
@@ -1439,13 +1485,19 @@ function homeHTML(P,mates){
     <div class="kt">All home!</div>
     <div class="ksub"><b style="color:${P.color}">${symOf(P)} ${esc(P.name)}</b> now plays for ${mates.map(m=>`<b style="color:${m.color}">${symOf(m)} ${esc(m.name)}</b>`).join(' & ')}</div></div>`}
 function playAgain(){if(mode==='online')leaveOnline();else store.set('fm-game',null);backToSetup()}
+function oppOut(){return G.marbles.filter(m=>G.players[m.o]&&G.players[m.o].team!==G.winner.team&&m.pos.t!=='h').length}
 function credit(){
   if(!G||!G.winner||!G.id)return[];const done=store.get('mm-credited')||[];if(done.includes(G.id))return[];
   done.push(G.id);store.set('mm-credited',done.slice(-200));
-  const mine=mode==='online'?[ON.seat]:G.players.map((p,i)=>i);const out=[];
-  for(const i of mine){const p=G.players[i];if(!p||p.bot||p.team!==G.winner.team)continue;
+  const pts=oppOut();const mine=mode==='online'?[ON.seat]:G.players.map((p,i)=>i);const out=[];
+  for(const i of mine){const p=G.players[i];if(!p||p.bot)continue;
     const nm=mode==='online'?(ON.data&&ON.data.seats[i]&&ON.data.seats[i].name)||p.name:p.name;
-    const pr=prof(nm);pr.wins++;saveProf(pr);out.push({name:pr.name,wins:pr.wins,un:unlockItems(pr.wins),color:p.color})}
+    const won=p.team===G.winner.team,acct=logged()&&pkey(nm)===pkey(ME.name)&&(mode==='online'||i===0);
+    const pr=prof(nm);
+    if(acct){pr.games=(pr.games||0)+1;if(won)pr.points=(pr.points||0)+pts;if(API)queueResult({name:ME.name,gameId:G.id,won,points:won?pts:0})}
+    if(won)pr.wins++;
+    if(won||acct)saveProf(pr);
+    if(won)out.push({name:pr.name,wins:pr.wins,un:unlockItems(pr.wins),color:p.color,pts:acct?pts:null})}
   return out}
 function itemArt(it,col){if(it.t==='Marble')return marbleSVG(col,it.skin,190,'rv'+it.skin);if(it.t==='Symbol')return symBadge(it.sym,180);return marbleSVG(it.color,'classic',190,'rvc')}
 function reveal(c,k=0){
@@ -1461,7 +1513,7 @@ function reveal(c,k=0){
     <div class="acts">${it.t==='Marble'?'<button class="btn" id="rvuse">Use it now</button>':''}<button class="btn ghost" id="rvnext">${k+1<c.un.length?'Next reward':'Awesome!'}</button></div></div>`;
   r.className='';void r.offsetWidth;r.classList.add('go');
   const nb=$('#rvnext');nb.onclick=()=>reveal(c,k+1);
-  const ub=$('#rvuse');if(ub)ub.onclick=()=>{const p=prof(c.name);p.skin=it.skin;saveProf(p);ub.textContent='Equipped ✓';ub.disabled=true}}
+  const ub=$('#rvuse');if(ub)ub.onclick=()=>{setSkin(c.name,it.skin);ub.textContent='Equipped ✓';ub.disabled=true}}
 function showWin(){const cr=credit();
   const ws=G.players.filter(p=>p.team===G.winner.team),two=G.players.some((p,i)=>p.team!==i);
   const head=two?'Team '+'AB'[G.winner.team]+' wins!':ws[0].name+' wins!';
@@ -1470,7 +1522,7 @@ function showWin(){const cr=credit();
     <h2>${esc(head)}</h2>
     <div class="who">${ws.map((p,i)=>`<span style="animation-delay:${.7+i*.15}s"><i style="background:${p.color}"></i>${symOf(p)} ${esc(p.name)}</span>`).join('')}</div>
     <p>${G.winner.forfeit!=null&&G.players[G.winner.forfeit]?esc(G.players[G.winner.forfeit].name)+' left the game. Win by forfeit!':'All '+ws.length*5+' marbles safe at home after '+G.turn+' turns.'}</p>
-    ${cr.map((c,i)=>`<div class="unl"><b>${esc(c.name)}</b>: win #${c.wins}${c.un.length?'':nextUnlock(c.wins)?` · ${nextUnlock(c.wins)-c.wins} more to your next unlock`:''}</div>${c.un.length?`<button class="btn gift" data-gift="${i}">🎁 ${esc(c.name)}, open your reward!</button>`:''}`).join('')}
+    ${cr.map((c,i)=>`<div class="unl"><b>${esc(c.name)}</b>: win #${c.wins}${c.pts!=null?` · <b class="ptsg">+${c.pts} point${c.pts===1?'':'s'}</b>`:''}${c.un.length?'':nextUnlock(c.wins)?` · ${nextUnlock(c.wins)-c.wins} more to your next unlock`:''}</div>${c.un.length?`<button class="btn gift" data-gift="${i}">🎁 ${esc(c.name)}, open your reward!</button>`:''}`).join('')}
     <div class="acts"><button class="btn big" id="again">Play again</button><button class="btn ghost" id="lookb">See the board</button></div></div>`;
   w.querySelectorAll('[data-gift]').forEach(b=>b.onclick=()=>{const c=cr[+b.dataset.gift];b.remove();reveal(c)});
   w.classList.remove('hide');$('#wbg').classList.remove('hide');$('#again').onclick=playAgain;$('#lookb').onclick=()=>{w.classList.add('hide');$('#wbg').classList.add('hide');fireworks(false)};
@@ -1575,8 +1627,80 @@ $('#undo').onclick=()=>{if(!undoSnap||mode!=='local')return;G=JSON.parse(undoSna
 $('#newg').onclick=e=>{if(mode==='tut'){mode='local';backToSetup();return}const lbl=mode==='online'?'Leave game':'New game';
   if(!newArm){newArm=true;e.target.textContent='Tap again to '+(mode==='online'?'leave':'quit');setTimeout(()=>{newArm=false;e.target.textContent=lbl},2500);return}
   newArm=false;e.target.textContent=lbl;if(mode==='online')leaveOnline();backToSetup()};
-window.__fm={get GM(){return GM},get G(){return G},render:()=>render(),get ON(){return ON},get TUT(){return TUT},LESSONS,loadLesson};
-renderSetup();
+// ---------- accounts (login), leaderboard ----------
+const API=!!window.MM_API;
+let ME=store.get('mm-me'); // {name, token} when logged in, {guest:true} for guests, null before choosing
+const logged=()=>!!(ME&&!ME.guest&&ME.name);
+async function api(path,body){
+  const r=await fetch(path,body?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}:{cache:'no-store'});
+  const j=await r.json().catch(()=>({}));if(!r.ok){const e=new Error(j.error||'Can’t reach the server. Check your connection.');e.j=j;e.status=r.status;throw e}return j}
+function syncMe(pl){if(!pl)return;const pr=prof(pl.name);Object.assign(pr,{name:pl.name,wins:pl.wins,points:pl.points,games:pl.games,skin:pl.skin||pr.skin});saveProf(pr);
+  if(ME&&!ME.guest&&pkey(ME.name)===pkey(pl.name)){ME.name=pl.name;store.set('mm-me',ME)}}
+const pinH=(n,p)=>{let h=2166136261;for(const c of pkey(n)+'|'+p){h^=c.charCodeAt(0);h=Math.imul(h,16777619)>>>0}return h.toString(36)};
+function setMe(m){ME=m;store.set('mm-me',m);if(logged()){S.rows[0].name=ME.name;S.rows[0].bot=false;S.jname=ME.name;saveS()}}
+async function refreshMe(){if(!API||!logged()||!ME.token)return;
+  try{syncMe((await api('/api/me',{token:ME.token})).player);await flushResults();if(!$('#setup').classList.contains('hide'))renderSetup()}
+  catch(e){if(e.j&&e.j.relogin){toast('Please log in again.');setMe(null);openLogin()}}}
+function queueResult(r){const q=store.get('mm-pend')||[];q.push(r);store.set('mm-pend',q.slice(-50));flushResults()}
+async function flushResults(){if(!API||!logged()||!ME.token)return;let q=store.get('mm-pend')||[];
+  while(q.length){const r=q[0];if(pkey(r.name)!==pkey(ME.name)){q.shift();continue}
+    try{const j=await api('/api/result',{token:ME.token,gameId:r.gameId,won:r.won,points:r.points});syncMe(j.player)}catch(e){if(e.status>=400&&e.status<500&&!(e.j&&e.j.relogin)){q.shift();continue}break}
+    q.shift();store.set('mm-pend',q)}store.set('mm-pend',q)}
+function setSkin(name,skin){const p=prof(name);p.skin=skin;saveProf(p);
+  if(API&&logged()&&ME.token&&pkey(name)===pkey(ME.name))api('/api/skin',{token:ME.token,skin}).catch(()=>{})}
+// ---- login screen
+const LG={confirm:'',busy:false};
+function openLogin(){show('login');LG.confirm='';$('#lgname').value=(ME&&ME.name)||'';$('#lgpin').value='';lgMsg('');lgBtn();setTimeout(()=>{try{$('#lgname').focus({preventScroll:true})}catch(e){}},50)}
+function lgMsg(t,c){const m=$('#lgmsg');m.textContent=t;m.style.color=c||''}
+function lgBtn(){$('#lggo').textContent=LG.busy?'One moment…':LG.confirm?'Create player':'Log in';$('#lggo').disabled=LG.busy}
+async function doLogin(){if(LG.busy)return;
+  const name=$('#lgname').value.trim().replace(/\s+/g,' '),pin=$('#lgpin').value.trim();
+  if(!name)return lgMsg('Type your name.');if(!/^\d{4}$/.test(pin))return lgMsg('Your PIN is 4 numbers.');
+  const create=LG.confirm===pkey(name)+'|'+pin;
+  if(!API){const ac=store.get('mm-accts')||{},a=ac[pkey(name)];
+    if(!a&&!create){LG.confirm=pkey(name)+'|'+pin;lgBtn();return lgMsg(`New player! Tap “Create player” to make “${name}” with this PIN.`,'var(--gold,#ffd23f)')}
+    if(a&&a.pin!==pinH(name,pin))return lgMsg('Wrong PIN.');
+    if(!a){ac[pkey(name)]={name,pin:pinH(name,pin)};store.set('mm-accts',ac)}
+    setMe({name:a?a.name:name,token:null});return loggedIn(!a)}
+  LG.busy=true;lgBtn();lgMsg('');
+  try{const j=await api('/api/login',{name,pin,create,wins:create?prof(name).wins:0});
+    setMe({name:j.player.name,token:j.token});syncMe(j.player);LG.busy=false;loggedIn(j.created)}
+  catch(e){LG.busy=false;
+    if(e.j&&e.j.missing){LG.confirm=pkey(name)+'|'+pin;lgBtn();return lgMsg(`New player! Tap “Create player” to make “${name}” with this PIN. Remember it: you’ll need it on other phones.`,'var(--gold,#ffd23f)')}
+    lgBtn();lgMsg(e.message)}}
+function loggedIn(created){toast(created?'Welcome, '+ME.name+'! Your account is ready.':'Welcome back, '+ME.name+'!');flushResults();show('setup');renderSetup()}
+$('#lggo').onclick=doLogin;
+$('#lgpin').addEventListener('keydown',e=>{if(e.key==='Enter')doLogin()});
+$('#lgname').addEventListener('keydown',e=>{if(e.key==='Enter')$('#lgpin').focus()});
+$('#lgname').addEventListener('input',()=>{if(LG.confirm){LG.confirm='';lgBtn();lgMsg('')}});
+$('#lgpin').addEventListener('input',e=>{e.target.value=e.target.value.replace(/\D/g,'').slice(0,4);if(LG.confirm&&!LG.confirm.endsWith('|'+e.target.value)){LG.confirm='';lgBtn();lgMsg('')}});
+$('#lgguest').onclick=()=>{if(logged())S.rows[0].name='';setMe({guest:true});show('setup');renderSetup()};
+let outArm=false;
+$('#meb').onclick=async()=>{
+  if(!logged()){openLogin();return}
+  if(!outArm){outArm=true;$('#meb .mn').textContent='Log out?';setTimeout(()=>{outArm=false;renderMe()},2500);return}
+  outArm=false;if(API&&ME.token)api('/api/logout',{token:ME.token}).catch(()=>{});S.rows[0].name='';S.jname='';saveS();setMe(null);openLogin()};
+function renderMe(){const b=$('#meb');if(!b)return;
+  b.innerHTML=logged()?`${marbleSVG(COLORS[0],skinFor(ME.name),22,'meb')}<span class="mn">${esc(ME.name)}</span>`:`<span class="mn">Guest · Log in</span>`;
+  b.classList.toggle('guest',!logged())}
+// ---- leaderboard
+function localBoard(){return Object.values(store.get('mm-accts')||{}).map(a=>{const p=prof(a.name);return{name:p.name,points:p.points||0,wins:p.wins||0,games:p.games||0,skin:p.skin}})
+  .sort((a,b)=>b.points-a.points||b.wins-a.wins||a.name.localeCompare(b.name))}
+async function openLeaders(){show('leaders');renderLeaders(null);
+  try{renderLeaders(API?(await api('/api/leaderboard')).players:localBoard())}catch(e){renderLeaders(null,e.message)}}
+function renderLeaders(rows,err){
+  const me=logged()?pkey(ME.name):'';
+  $('#lb').innerHTML=`<button class="back" id="lbback">← Back</button><h1 class="lkt">Leaderboard</h1>
+    <p class="lbx">Win a game to score <b>1 point for every opponent marble still outside its safe zone</b>. Points keep adding up.</p>
+    ${err?`<p class="msg">${esc(err)}</p>`:!rows?'<p class="lbx">Loading…</p>':!rows.length?'<p class="lbx">No players yet. Log in and win a game to get on the board!</p>':
+    `<ol class="lbl">${rows.map((r,i)=>`<li class="${pkey(r.name)===me?'me':''}"><span class="rk r${i<3?i+1:0}">${i+1}</span>${marbleSVG(COLORS[i%8],r.skin||'classic',30,'lb'+i)}
+      <span class="lbn"><b>${esc(r.name)}</b><small>${r.wins} win${r.wins===1?'':'s'} · ${r.games} game${r.games===1?'':'s'}</small></span><span class="lbp"><b>${r.points}</b><small>pts</small></span></li>`).join('')}</ol>`}
+    ${logged()?'':`<p class="lbx">You’re playing as a guest, so your games aren’t counted. <button class="linkb" id="lblog">Log in</button></p>`}`;
+  $('#lbback').onclick=()=>{show('setup');renderSetup()};const l=$('#lblog');if(l)l.onclick=openLogin}
+$('#leadb').onclick=openLeaders;
+function boot(){if(ME){show('setup');renderSetup();refreshMe()}else{renderSetup();openLogin()}}
+window.__fm={get ME(){return ME},get GM(){return GM},get G(){return G},render:()=>render(),get ON(){return ON},get TUT(){return TUT},LESSONS,loadLesson};
+boot();
 // ---------- opening animation ----------
 (function intro(){
   const el=$('#intro');if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
@@ -1598,7 +1722,7 @@ renderSetup();
   $('#istart').addEventListener('click',close);setTimeout(()=>{try{$('#istart').focus({preventScroll:true})}catch(e){}},3200)})();
 (async()=>{try{if(window.claude&&typeof window.claude.use==='function'){const r=await Promise.all([window.claude.use('db'),window.claude.use('room')]);DB=r[0];ROOM=r[1]}}catch(e){}
   CAPS=true;if(!$('#setup').classList.contains('hide'))renderSetup();
-  const og=store.get('mm-online');if(DB&&og&&og.code&&S.mode==='online'&&!G)enterOnline(og.code)})();
+  const og=store.get('mm-online');if(ME&&DB&&og&&og.code&&S.mode==='online'&&!G)enterOnline(og.code)})();
 }
 </script>
 </body></html>
