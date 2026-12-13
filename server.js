@@ -20,7 +20,7 @@ const rooms = new Map();  // room name -> Map(conn -> presence)
 const { PG } = require('./db');
 const DBURL = process.env.DATABASE_URL || '';
 const pg = DBURL ? new PG(DBURL) : null;
-const mem = { players: new Map(), sessions: new Map(), results: new Set(), docs: new Map() };
+const mem = { players: new Map(), sessions: new Map(), results: new Map(), docs: new Map() };
 let ready = Promise.resolve();
 if (pg) {
   ready = (async () => {
@@ -31,7 +31,8 @@ if (pg) {
       `create table if not exists mm_sessions(token text primary key, player_key text not null, created timestamptz default now())`,
       `create table if not exists mm_results(game_id text not null, player_key text not null, won boolean not null,
          points int not null, at timestamptz default now(), primary key(game_id, player_key))`,
-      `create table if not exists mm_docs(path text primary key, data jsonb not null, updated timestamptz default now())`
+      `create table if not exists mm_docs(path text primary key, data jsonb not null, updated timestamptz default now())`,
+      `alter table mm_results add column if not exists st jsonb not null default '{}'`
     ]) await pg.query(q);
     console.log('Connected to Neon: data is being saved.');
   })().catch(e => { console.error('Could not set up the database:', e.message); });
@@ -76,18 +77,22 @@ const data = {
     if (!pg) { const p = mem.players.get(key); if (p) p.profile = { ...p.profile, skin }; return p; }
     return (await pg.query(`update mm_players set profile=profile||jsonb_build_object('skin',$2::text), updated=now() where key=$1 returning *`, [key, skin]))[0];
   },
-  async result(gameId, key, won, points) {
+  async result(gameId, key, won, points, st) {
     if (!pg) {
       const id = gameId + '|' + key, p = mem.players.get(key);
       if (!p || mem.results.has(id)) return { p, dup: true };
-      mem.results.add(id); p.games++; p.points += points; if (won) p.wins++; return { p, dup: false };
+      mem.results.set(id, { key, won, points, st, at: new Date().toISOString() }); p.games++; p.points += points; if (won) p.wins++; return { p, dup: false };
     }
-    const r = await pg.query(`with ins as (insert into mm_results(game_id,player_key,won,points) values($1,$2,$3::boolean,$4::int)
+    const r = await pg.query(`with ins as (insert into mm_results(game_id,player_key,won,points,st) values($1,$2,$3::boolean,$4::int,$5::jsonb)
         on conflict do nothing returning 1)
       update mm_players set wins=wins+(case when $3::boolean then 1 else 0 end), points=points+$4::int, games=games+1, updated=now()
-      where key=$2 and exists(select 1 from ins) returning *`, [gameId, key, won, points]);
+      where key=$2 and exists(select 1 from ins) returning *`, [gameId, key, won, points, st || {}]);
     if (r[0]) return { p: r[0], dup: false };
     return { p: await this.player(key), dup: true };
+  },
+  async history(key) {
+    if (!pg) return [...mem.results.values()].filter(r => r.key === key).map(({ won, points, st, at }) => ({ won, points, st, at }));
+    return pg.query('select won, points, st, at from mm_results where player_key=$1 order by at limit 3000', [key]);
   },
   async leaderboard() {
     await ready;
@@ -164,11 +169,16 @@ async function api(req, res, url) {
     if (url === '/api/me') return out(200, { player: pub(me) });
     if (url === '/api/logout') { await data.endSession(b.token); return out(200, { ok: true }); }
     if (url === '/api/skin') { if (typeof b.skin !== 'string' || b.skin.length > 20) return out(400, {}); return out(200, { player: pub(await data.setSkin(me.key, b.skin)) }); }
+    if (url === '/api/stats') return out(200, { player: pub(me), games: await data.history(me.key) });
     if (url === '/api/result') {
       const gid = String(b.gameId || '');
       if (!/^[A-Za-z0-9_\-]{4,60}$/.test(gid)) return out(400, { error: 'bad game' });
       const won = !!b.won, pts = won ? Math.max(0, Math.min(35, b.points | 0)) : 0;
-      const r = await data.result(gid, me.key, won, pts);
+      const st = {};
+      if (b.stats && typeof b.stats === 'object') for (const k of ['k', 'kd', 'b', 'bd', 'jk', 'tr', 't', 'n', 'turns'])
+        if (Number.isFinite(+b.stats[k])) st[k] = Math.max(0, Math.min(5000, Math.round(+b.stats[k])));
+      if (b.stats && (b.stats.mode === 'online' || b.stats.mode === 'local')) st.mode = b.stats.mode;
+      const r = await data.result(gid, me.key, won, pts, st);
       return out(200, { player: pub(r.p), duplicate: r.dup });
     }
     return out(404, { error: 'Not found' });
